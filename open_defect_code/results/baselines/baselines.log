@@ -1,0 +1,333 @@
+Overriding model.yaml nc=80 with nc=1
+b_yolo_pre {"step": 100, "loss": 145.3313, "min": 0.5}
+b_yolo_pre {"step": 200, "loss": 80.1723, "min": 1.1}
+b_yolo_pre {"step": 300, "loss": 58.9782, "min": 1.6}
+b_yolo_pre {"step": 400, "loss": 50.2954, "min": 2.2}
+b_yolo_pre {"step": 500, "loss": 46.0958, "min": 2.7}
+b_yolo_pre {"step": 600, "loss": 43.7425, "min": 3.3}
+b_yolo_pre {"step": 700, "loss": 41.2046, "min": 3.8}
+b_yolo_pre {"step": 800, "loss": 39.9403, "min": 4.4}
+b_yolo_pre {"step": 900, "loss": 39.5429, "min": 4.9}
+b_yolo_pre {"step": 1000, "loss": 37.9968, "min": 5.5}
+b_yolo_pre {"step": 1100, "loss": 37.1771, "min": 6.0}
+b_yolo_pre {"step": 1200, "loss": 36.1564, "min": 6.5}
+b_yolo_pre {"step": 1300, "loss": 35.8425, "min": 7.2}
+b_yolo_pre {"step": 1400, "loss": 35.2864, "min": 7.7}
+b_yolo_pre {"step": 1500, "loss": 35.1221, "min": 8.3, "AP": 0.486575600342149, "F1": 0.5719806763285024, "P": 0.7872340425531915, "R": 0.44916540212443096, "thr": 0.5689058899879456}
+b_yolo_pre done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_scratch_10 {"step": 100, "loss": 156.7866, "min": 0.5}
+b_yolo_scratch_10 {"step": 200, "loss": 97.9026, "min": 0.9}
+b_yolo_scratch_10 {"step": 300, "loss": 76.9823, "min": 1.4}
+b_yolo_scratch_10 {"step": 400, "loss": 66.5664, "min": 1.8}
+b_yolo_scratch_10 {"step": 500, "loss": 58.9014, "min": 2.3}
+b_yolo_scratch_10 {"step": 600, "loss": 53.6476, "min": 2.7}
+b_yolo_scratch_10 {"step": 700, "loss": 49.6979, "min": 3.1}
+b_yolo_scratch_10 {"step": 800, "loss": 47.9767, "min": 3.6, "AP": 0.6822235620710486, "F1": 0.6718885987815493, "P": 0.7877551020408163, "R": 0.5857359635811836, "thr": 0.313214510679245}
+b_yolo_scratch_10 done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_ft_10 {"step": 100, "loss": 82.8012, "min": 0.4}
+b_yolo_ft_10 {"step": 200, "loss": 63.7803, "min": 0.9}
+b_yolo_ft_10 {"step": 300, "loss": 55.7571, "min": 1.3}
+b_yolo_ft_10 {"step": 400, "loss": 51.5843, "min": 1.8}
+b_yolo_ft_10 {"step": 500, "loss": 47.2965, "min": 2.2}
+b_yolo_ft_10 {"step": 600, "loss": 44.5378, "min": 2.7}
+b_yolo_ft_10 {"step": 700, "loss": 42.3216, "min": 3.1}
+b_yolo_ft_10 {"step": 800, "loss": 41.3029, "min": 3.5, "AP": 0.5300389510604717, "F1": 0.5306772908366535, "P": 0.5587248322147651, "R": 0.5053110773899848, "thr": 0.45902779698371887}
+b_yolo_ft_10 done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_scratch_50 {"step": 100, "loss": 166.1082, "min": 0.4}
+b_yolo_scratch_50 {"step": 200, "loss": 98.9434, "min": 0.9}
+b_yolo_scratch_50 {"step": 300, "loss": 79.5138, "min": 1.3}
+b_yolo_scratch_50 {"step": 400, "loss": 67.971, "min": 1.7}
+b_yolo_scratch_50 {"step": 500, "loss": 61.7449, "min": 2.2}
+b_yolo_scratch_50 {"step": 600, "loss": 58.631, "min": 2.6}
+b_yolo_scratch_50 {"step": 700, "loss": 54.5755, "min": 3.0}
+b_yolo_scratch_50 {"step": 800, "loss": 52.5445, "min": 3.5, "AP": 0.8266765945826599, "F1": 0.7898894154818324, "P": 0.8237232289950577, "R": 0.7587253414264037, "thr": 0.26451945304870605}
+b_yolo_scratch_50 done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_ft_50 {"step": 100, "loss": 80.4694, "min": 0.4}
+b_yolo_ft_50 {"step": 200, "loss": 68.605, "min": 0.9}
+b_yolo_ft_50 {"step": 300, "loss": 62.968, "min": 1.3}
+b_yolo_ft_50 {"step": 400, "loss": 58.6152, "min": 1.7}
+b_yolo_ft_50 {"step": 500, "loss": 54.342, "min": 2.2}
+b_yolo_ft_50 {"step": 600, "loss": 52.957, "min": 2.6}
+b_yolo_ft_50 {"step": 700, "loss": 50.2798, "min": 3.0}
+b_yolo_ft_50 {"step": 800, "loss": 49.3763, "min": 3.5, "AP": 0.8277971848983082, "F1": 0.7862969004893963, "P": 0.8500881834215167, "R": 0.7314112291350531, "thr": 0.3666316866874695}
+b_yolo_ft_50 done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_scratch_1000 {"step": 100, "loss": 173.6134, "min": 0.4}
+b_yolo_scratch_1000 {"step": 200, "loss": 107.8707, "min": 0.9}
+b_yolo_scratch_1000 {"step": 300, "loss": 86.6777, "min": 1.3}
+b_yolo_scratch_1000 {"step": 400, "loss": 76.859, "min": 1.7}
+b_yolo_scratch_1000 {"step": 500, "loss": 70.43, "min": 2.1}
+b_yolo_scratch_1000 {"step": 600, "loss": 66.6266, "min": 2.5}
+b_yolo_scratch_1000 {"step": 700, "loss": 64.8032, "min": 3.0}
+b_yolo_scratch_1000 {"step": 800, "loss": 62.4433, "min": 3.4, "AP": 0.8503212331837667, "F1": 0.812403100775194, "P": 0.8304278922345484, "R": 0.795144157814871, "thr": 0.1995490938425064}
+b_yolo_scratch_1000 done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_ft_1000 {"step": 100, "loss": 88.1317, "min": 0.4}
+b_yolo_ft_1000 {"step": 200, "loss": 78.1867, "min": 0.9}
+b_yolo_ft_1000 {"step": 300, "loss": 70.9229, "min": 1.3}
+b_yolo_ft_1000 {"step": 400, "loss": 66.4514, "min": 1.7}
+b_yolo_ft_1000 {"step": 500, "loss": 63.4263, "min": 2.2}
+b_yolo_ft_1000 {"step": 600, "loss": 61.2368, "min": 2.6}
+b_yolo_ft_1000 {"step": 700, "loss": 60.6656, "min": 3.0}
+b_yolo_ft_1000 {"step": 800, "loss": 59.3447, "min": 3.5, "AP": 0.8790865319525922, "F1": 0.8221709006928406, "P": 0.834375, "R": 0.8103186646433991, "thr": 0.22772733867168427}
+b_yolo_ft_1000 done
+=== restart with queue_baselines2.sh ===
+skip b_yolo_pre
+skip b_yolo_scratch_10
+skip b_yolo_ft_10
+skip b_yolo_scratch_50
+skip b_yolo_ft_50
+skip b_yolo_scratch_1000
+skip b_yolo_ft_1000
+b_centernet_pre {"step": 100, "loss": 3.0737, "min": 5.5}
+b_centernet_pre {"step": 200, "loss": 2.0947, "min": 16.8}
+b_centernet_pre {"step": 300, "loss": 1.5643, "min": 21.7}
+=== restart 2: flush denormals ===
+skip b_yolo_pre
+skip b_yolo_scratch_10
+skip b_yolo_ft_10
+skip b_yolo_scratch_50
+skip b_yolo_ft_50
+skip b_yolo_scratch_1000
+skip b_yolo_ft_1000
+b_centernet_pre {"step": 100, "loss": 3.0737, "min": 1.6}
+b_centernet_pre {"step": 200, "loss": 2.0947, "min": 3.1}
+b_centernet_pre {"step": 300, "loss": 1.5643, "min": 4.8}
+b_centernet_pre {"step": 400, "loss": 1.2719, "min": 6.4}
+b_centernet_pre {"step": 500, "loss": 1.1139, "min": 8.0}
+b_centernet_pre {"step": 600, "loss": 1.0162, "min": 9.7}
+b_centernet_pre {"step": 700, "loss": 0.9282, "min": 11.0}
+b_centernet_pre {"step": 800, "loss": 0.8536, "min": 12.4}
+b_centernet_pre {"step": 900, "loss": 0.8285, "min": 13.9}
+b_centernet_pre {"step": 1000, "loss": 0.7364, "min": 15.5}
+b_centernet_pre {"step": 1100, "loss": 0.7063, "min": 17.1}
+b_centernet_pre {"step": 1200, "loss": 0.6605, "min": 18.6}
+b_centernet_pre {"step": 1300, "loss": 0.6301, "min": 20.0}
+b_centernet_pre {"step": 1400, "loss": 0.6208, "min": 21.4}
+b_centernet_pre {"step": 1500, "loss": 0.5916, "min": 22.8, "AP": 0.485716218097716, "F1": 0.574712643678161, "P": 0.7792207792207793, "R": 0.4552352048558422, "thr": 0.4216306507587433}
+b_centernet_pre done
+b_centernet_scratch_10 {"step": 100, "loss": 3.6097, "min": 1.5}
+b_centernet_scratch_10 {"step": 200, "loss": 2.4579, "min": 2.8}
+b_centernet_scratch_10 {"step": 300, "loss": 1.7869, "min": 4.2}
+b_centernet_scratch_10 {"step": 400, "loss": 1.3724, "min": 5.5}
+b_centernet_scratch_10 {"step": 500, "loss": 1.0792, "min": 6.8}
+b_centernet_scratch_10 {"step": 600, "loss": 0.9274, "min": 8.2}
+b_centernet_scratch_10 {"step": 700, "loss": 0.7993, "min": 9.5}
+b_centernet_scratch_10 {"step": 800, "loss": 0.728, "min": 10.8, "AP": 0.5971276444612101, "F1": 0.6098945660989457, "P": 0.6550522648083623, "R": 0.5705614567526556, "thr": 0.37483975291252136}
+b_centernet_scratch_10 done
+b_centernet_ft_10 {"step": 100, "loss": 1.6623, "min": 1.2}
+b_centernet_ft_10 {"step": 200, "loss": 1.0426, "min": 2.4}
+b_centernet_ft_10 {"step": 300, "loss": 0.8884, "min": 3.7}
+b_centernet_ft_10 {"step": 400, "loss": 0.8022, "min": 4.9}
+b_centernet_ft_10 {"step": 500, "loss": 0.6774, "min": 6.1}
+b_centernet_ft_10 {"step": 600, "loss": 0.5866, "min": 7.3}
+b_centernet_ft_10 {"step": 700, "loss": 0.5346, "min": 8.5}
+b_centernet_ft_10 {"step": 800, "loss": 0.5052, "min": 9.7, "AP": 0.5857999595817176, "F1": 0.590582601755786, "P": 0.622895622895623, "R": 0.5614567526555387, "thr": 0.34961721301078796}
+b_centernet_ft_10 done
+b_centernet_scratch_50 {"step": 100, "loss": 3.5131, "min": 1.2}
+b_centernet_scratch_50 {"step": 200, "loss": 2.1924, "min": 2.4}
+b_centernet_scratch_50 {"step": 300, "loss": 1.7326, "min": 3.6}
+b_centernet_scratch_50 {"step": 400, "loss": 1.413, "min": 4.8}
+b_centernet_scratch_50 {"step": 500, "loss": 1.2404, "min": 6.0}
+b_centernet_scratch_50 {"step": 600, "loss": 1.0758, "min": 7.2}
+b_centernet_scratch_50 {"step": 700, "loss": 0.9408, "min": 8.4}
+b_centernet_scratch_50 {"step": 800, "loss": 0.9004, "min": 9.6, "AP": 0.8296043114745547, "F1": 0.7695961995249406, "P": 0.804635761589404, "R": 0.7374810318664643, "thr": 0.36780428886413574}
+b_centernet_scratch_50 done
+b_centernet_ft_50 {"step": 100, "loss": 1.826, "min": 1.2}
+b_centernet_ft_50 {"step": 200, "loss": 1.2105, "min": 2.4}
+b_centernet_ft_50 {"step": 300, "loss": 1.0704, "min": 3.6}
+b_centernet_ft_50 {"step": 400, "loss": 0.9466, "min": 4.9}
+b_centernet_ft_50 {"step": 500, "loss": 0.8578, "min": 6.1}
+b_centernet_ft_50 {"step": 600, "loss": 0.7621, "min": 7.3}
+b_centernet_ft_50 {"step": 700, "loss": 0.7082, "min": 8.5}
+b_centernet_ft_50 {"step": 800, "loss": 0.6896, "min": 9.7, "AP": 0.8363795231753729, "F1": 0.8080321285140563, "P": 0.8583617747440273, "R": 0.7632776934749621, "thr": 0.44932714104652405}
+b_centernet_ft_50 done
+b_centernet_scratch_1000 {"step": 100, "loss": 3.7184, "min": 1.2}
+b_centernet_scratch_1000 {"step": 200, "loss": 2.632, "min": 2.4}
+b_centernet_scratch_1000 {"step": 300, "loss": 2.0514, "min": 3.6}
+b_centernet_scratch_1000 {"step": 400, "loss": 1.6829, "min": 4.8}
+b_centernet_scratch_1000 {"step": 500, "loss": 1.5015, "min": 6.0}
+b_centernet_scratch_1000 {"step": 600, "loss": 1.3444, "min": 7.2}
+b_centernet_scratch_1000 {"step": 700, "loss": 1.2479, "min": 8.4}
+b_centernet_scratch_1000 {"step": 800, "loss": 1.19, "min": 9.6, "AP": 0.8731162098518578, "F1": 0.8044444444444445, "P": 0.7858176555716353, "R": 0.8239757207890743, "thr": 0.3249763548374176}
+b_centernet_scratch_1000 done
+b_centernet_ft_1000 {"step": 100, "loss": 2.0086, "min": 1.2}
+b_centernet_ft_1000 {"step": 200, "loss": 1.5319, "min": 2.4}
+b_centernet_ft_1000 {"step": 300, "loss": 1.3403, "min": 3.6}
+b_centernet_ft_1000 {"step": 400, "loss": 1.2156, "min": 4.8}
+b_centernet_ft_1000 {"step": 500, "loss": 1.1135, "min": 6.1}
+b_centernet_ft_1000 {"step": 600, "loss": 1.0314, "min": 8.1}
+b_centernet_ft_1000 {"step": 700, "loss": 1.0217, "min": 9.7}
+b_centernet_ft_1000 {"step": 800, "loss": 0.9607, "min": 11.2, "AP": 0.9135778491094795, "F1": 0.8627145085803432, "P": 0.8876404494382022, "R": 0.8391502276176024, "thr": 0.3691824674606323}
+b_centernet_ft_1000 done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_scratch_10_s1 {"step": 100, "loss": 167.7641, "min": 20.6}
+b_yolo_scratch_10_s1 {"step": 200, "loss": 98.7256, "min": 23.8}
+b_yolo_scratch_10_s1 {"step": 300, "loss": 75.021, "min": 24.2}
+b_yolo_scratch_10_s1 {"step": 400, "loss": 63.7455, "min": 24.7}
+b_yolo_scratch_10_s1 {"step": 500, "loss": 57.5814, "min": 25.1}
+b_yolo_scratch_10_s1 {"step": 600, "loss": 52.0994, "min": 25.5}
+b_yolo_scratch_10_s1 {"step": 700, "loss": 47.7382, "min": 26.0}
+b_yolo_scratch_10_s1 {"step": 800, "loss": 45.362, "min": 26.4, "AP": 0.2072351747705438, "F1": 0.36433121019108283, "P": 0.31394072447859495, "R": 0.4339908952959029, "thr": 0.18847855925559998}
+b_yolo_scratch_10_s1 done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_ft_10_s1 {"step": 100, "loss": 86.8905, "min": 0.4}
+b_yolo_ft_10_s1 {"step": 200, "loss": 67.6956, "min": 0.9}
+b_yolo_ft_10_s1 {"step": 300, "loss": 57.7366, "min": 1.3}
+b_yolo_ft_10_s1 {"step": 400, "loss": 49.8686, "min": 1.8}
+b_yolo_ft_10_s1 {"step": 500, "loss": 47.5915, "min": 2.2}
+b_yolo_ft_10_s1 {"step": 600, "loss": 44.2953, "min": 2.6}
+b_yolo_ft_10_s1 {"step": 700, "loss": 42.4856, "min": 3.1}
+b_yolo_ft_10_s1 {"step": 800, "loss": 41.0263, "min": 3.5, "AP": 0.5615619510174072, "F1": 0.5812619502868068, "P": 0.7855297157622739, "R": 0.4613050075872534, "thr": 0.378094881772995}
+b_yolo_ft_10_s1 done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_scratch_10_s2 {"step": 100, "loss": 176.4857, "min": 0.4}
+b_yolo_scratch_10_s2 {"step": 200, "loss": 105.7636, "min": 0.8}
+b_yolo_scratch_10_s2 {"step": 300, "loss": 79.1779, "min": 1.3}
+b_yolo_scratch_10_s2 {"step": 400, "loss": 69.682, "min": 1.7}
+b_yolo_scratch_10_s2 {"step": 500, "loss": 59.6158, "min": 2.2}
+b_yolo_scratch_10_s2 {"step": 600, "loss": 54.838, "min": 2.7}
+b_yolo_scratch_10_s2 {"step": 700, "loss": 50.2015, "min": 3.1}
+b_yolo_scratch_10_s2 {"step": 800, "loss": 48.8443, "min": 3.6, "AP": 0.5099475552676883, "F1": 0.5386779184247539, "P": 0.5019659239842726, "R": 0.5811836115326252, "thr": 0.1726488620042801}
+b_yolo_scratch_10_s2 done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_ft_10_s2 {"step": 100, "loss": 83.7909, "min": 0.4}
+b_yolo_ft_10_s2 {"step": 200, "loss": 70.3217, "min": 0.8}
+b_yolo_ft_10_s2 {"step": 300, "loss": 59.9311, "min": 1.2}
+b_yolo_ft_10_s2 {"step": 400, "loss": 55.1817, "min": 1.7}
+b_yolo_ft_10_s2 {"step": 500, "loss": 50.1719, "min": 2.1}
+b_yolo_ft_10_s2 {"step": 600, "loss": 47.5718, "min": 2.5}
+b_yolo_ft_10_s2 {"step": 700, "loss": 45.3549, "min": 3.0}
+b_yolo_ft_10_s2 {"step": 800, "loss": 45.3689, "min": 3.5, "AP": 0.7037349702201704, "F1": 0.6858974358974359, "P": 0.7266553480475382, "R": 0.6494688922610015, "thr": 0.18359734117984772}
+b_yolo_ft_10_s2 done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_scratch_50_s1 {"step": 100, "loss": 164.7831, "min": 0.5}
+b_yolo_scratch_50_s1 {"step": 200, "loss": 101.6187, "min": 0.9}
+b_yolo_scratch_50_s1 {"step": 300, "loss": 78.1699, "min": 1.4}
+b_yolo_scratch_50_s1 {"step": 400, "loss": 66.6789, "min": 1.9}
+b_yolo_scratch_50_s1 {"step": 500, "loss": 61.9041, "min": 2.3}
+b_yolo_scratch_50_s1 {"step": 600, "loss": 57.1242, "min": 2.7}
+b_yolo_scratch_50_s1 {"step": 700, "loss": 53.5107, "min": 3.2}
+b_yolo_scratch_50_s1 {"step": 800, "loss": 52.1981, "min": 3.6, "AP": 0.8096792631503532, "F1": 0.7705426356589147, "P": 0.7876386687797148, "R": 0.7541729893778453, "thr": 0.21188083291053772}
+b_yolo_scratch_50_s1 done
+Overriding model.yaml nc=80 with nc=1
+b_yolo_ft_50_s1 {"step": 100, "loss": 86.5179, "min": 0.4}
+b_yolo_ft_50_s1 {"step": 200, "loss": 73.7642, "min": 0.9}
+b_yolo_ft_50_s1 {"step": 300, "loss": 65.5481, "min": 1.4}
+b_yolo_ft_50_s1 {"step": 400, "loss": 59.3595, "min": 1.8}
+b_yolo_ft_50_s1 {"step": 500, "loss": 56.393, "min": 2.2}
+b_yolo_ft_50_s1 {"step": 600, "loss": 54.3888, "min": 2.7}
+b_yolo_ft_50_s1 {"step": 700, "loss": 51.5141, "min": 3.1}
+b_yolo_ft_50_s1 {"step": 800, "loss": 51.2517, "min": 3.5, "AP": 0.8448242590320904, "F1": 0.8081761006289307, "P": 0.8384991843393148, "R": 0.779969650986343, "thr": 0.23161673545837402}
+b_yolo_ft_50_s1 done
+b_centernet_scratch_10_s1 {"step": 100, "loss": 3.5488, "min": 1.2}
+b_centernet_scratch_10_s1 {"step": 200, "loss": 2.431, "min": 2.4}
+b_centernet_scratch_10_s1 {"step": 300, "loss": 1.8991, "min": 3.6}
+b_centernet_scratch_10_s1 {"step": 400, "loss": 1.6558, "min": 4.9}
+b_centernet_scratch_10_s1 {"step": 500, "loss": 1.4382, "min": 6.1}
+b_centernet_scratch_10_s1 {"step": 600, "loss": 1.1655, "min": 7.3}
+b_centernet_scratch_10_s1 {"step": 700, "loss": 1.0018, "min": 8.5}
+b_centernet_scratch_10_s1 {"step": 800, "loss": 0.8886, "min": 9.7, "AP": 0.595682022425121, "F1": 0.6011014948859166, "P": 0.6241830065359477, "R": 0.5796661608497724, "thr": 0.24173420667648315}
+b_centernet_scratch_10_s1 done
+b_centernet_ft_10_s1 {"step": 100, "loss": 1.7197, "min": 1.3}
+b_centernet_ft_10_s1 {"step": 200, "loss": 1.2393, "min": 2.6}
+b_centernet_ft_10_s1 {"step": 300, "loss": 1.0525, "min": 4.0}
+b_centernet_ft_10_s1 {"step": 400, "loss": 0.8885, "min": 5.3}
+b_centernet_ft_10_s1 {"step": 500, "loss": 0.7744, "min": 6.6}
+b_centernet_ft_10_s1 {"step": 600, "loss": 0.6637, "min": 7.9}
+b_centernet_ft_10_s1 {"step": 700, "loss": 0.5916, "min": 9.1}
+b_centernet_ft_10_s1 {"step": 800, "loss": 0.5455, "min": 10.4, "AP": 0.5975323987807794, "F1": 0.5906642728904847, "P": 0.7230769230769231, "R": 0.4992412746585736, "thr": 0.40236613154411316}
+b_centernet_ft_10_s1 done
+b_centernet_scratch_10_s2 {"step": 100, "loss": 3.8809, "min": 1.3}
+b_centernet_scratch_10_s2 {"step": 200, "loss": 2.4979, "min": 2.6}
+b_centernet_scratch_10_s2 {"step": 300, "loss": 1.8034, "min": 3.9}
+b_centernet_scratch_10_s2 {"step": 400, "loss": 1.5166, "min": 5.2}
+b_centernet_scratch_10_s2 {"step": 500, "loss": 1.2477, "min": 6.5}
+b_centernet_scratch_10_s2 {"step": 600, "loss": 1.1156, "min": 7.7}
+b_centernet_scratch_10_s2 {"step": 700, "loss": 1.0156, "min": 9.0}
+b_centernet_scratch_10_s2 {"step": 800, "loss": 0.9549, "min": 10.2, "AP": 0.5993574768321378, "F1": 0.6043737574552684, "P": 0.5364705882352941, "R": 0.6919575113808801, "thr": 0.27713292837142944}
+b_centernet_scratch_10_s2 done
+b_centernet_ft_10_s2 {"step": 100, "loss": 1.8441, "min": 1.2}
+b_centernet_ft_10_s2 {"step": 200, "loss": 1.2192, "min": 2.6}
+b_centernet_ft_10_s2 {"step": 300, "loss": 0.9919, "min": 3.9}
+b_centernet_ft_10_s2 {"step": 400, "loss": 0.8681, "min": 5.1}
+b_centernet_ft_10_s2 {"step": 500, "loss": 0.7599, "min": 6.3}
+b_centernet_ft_10_s2 {"step": 600, "loss": 0.7045, "min": 7.6}
+b_centernet_ft_10_s2 {"step": 700, "loss": 0.5915, "min": 8.8}
+b_centernet_ft_10_s2 {"step": 800, "loss": 0.5733, "min": 10.1, "AP": 0.7021390368087487, "F1": 0.6892744479495269, "P": 0.7175697865353038, "R": 0.6631259484066768, "thr": 0.2985438108444214}
+b_centernet_ft_10_s2 done
+b_centernet_scratch_50_s1 {"step": 100, "loss": 3.5405, "min": 1.4}
+b_centernet_scratch_50_s1 {"step": 200, "loss": 2.4082, "min": 2.8}
+b_centernet_scratch_50_s1 {"step": 300, "loss": 1.8072, "min": 4.2}
+b_centernet_scratch_50_s1 {"step": 400, "loss": 1.4825, "min": 5.7}
+b_centernet_scratch_50_s1 {"step": 500, "loss": 1.3235, "min": 7.2}
+b_centernet_scratch_50_s1 {"step": 600, "loss": 1.2243, "min": 8.7}
+b_centernet_scratch_50_s1 {"step": 700, "loss": 1.0743, "min": 10.0}
+b_centernet_scratch_50_s1 {"step": 800, "loss": 1.0075, "min": 11.3, "AP": 0.8281555935430803, "F1": 0.7709923664122138, "P": 0.7757296466973886, "R": 0.7663125948406677, "thr": 0.31668251752853394}
+b_centernet_scratch_50_s1 done
+b_centernet_ft_50_s1 {"step": 100, "loss": 1.9654, "min": 1.4}
+b_centernet_ft_50_s1 {"step": 200, "loss": 1.4462, "min": 2.8}
+b_centernet_ft_50_s1 {"step": 300, "loss": 1.2186, "min": 4.3}
+b_centernet_ft_50_s1 {"step": 400, "loss": 1.0408, "min": 5.9}
+b_centernet_ft_50_s1 {"step": 500, "loss": 0.9451, "min": 7.4}
+b_centernet_ft_50_s1 {"step": 600, "loss": 0.8736, "min": 9.0}
+b_centernet_ft_50_s1 {"step": 700, "loss": 0.8093, "min": 10.4}
+b_centernet_ft_50_s1 {"step": 800, "loss": 0.7551, "min": 11.6, "AP": 0.877456192353577, "F1": 0.838659392049883, "P": 0.8621794871794872, "R": 0.8163884673748103, "thr": 0.3528631329536438}
+b_centernet_ft_50_s1 done
+b_frcnn_pre {"step": 100, "loss": 0.4557, "min": 6.1}
+b_frcnn_pre {"step": 200, "loss": 0.2487, "min": 13.5}
+b_frcnn_pre {"step": 300, "loss": 0.1631, "min": 19.2}
+b_frcnn_pre {"step": 400, "loss": 0.1176, "min": 25.0}
+b_frcnn_pre {"step": 500, "loss": 0.1013, "min": 30.9}
+b_frcnn_pre {"step": 600, "loss": 0.0892, "min": 37.0}
+b_frcnn_pre {"step": 700, "loss": 0.0802, "min": 42.8}
+b_frcnn_pre {"step": 800, "loss": 0.0742, "min": 49.2}
+b_frcnn_pre {"step": 900, "loss": 0.0686, "min": 55.1}
+b_frcnn_pre {"step": 1000, "loss": 0.0687, "min": 61.0}
+b_frcnn_pre {"step": 1100, "loss": 0.0686, "min": 66.6}
+b_frcnn_pre {"step": 1200, "loss": 0.0632, "min": 72.1}
+b_frcnn_pre {"step": 1300, "loss": 0.0567, "min": 78.1}
+b_frcnn_pre {"step": 1400, "loss": 0.053, "min": 84.5}
+b_frcnn_pre {"step": 1500, "loss": 0.0523, "min": 90.8, "AP": 0.4708831301021014, "F1": 0.55893536121673, "P": 0.7480916030534351, "R": 0.44613050075872535, "thr": 0.6612273454666138}
+b_frcnn_pre done
+b_frcnn_scratch_50 {"step": 100, "loss": 0.3126, "min": 6.0}
+b_frcnn_scratch_50 {"step": 200, "loss": 0.1509, "min": 11.9}
+b_frcnn_scratch_50 {"step": 300, "loss": 0.1379, "min": 17.9}
+b_frcnn_scratch_50 {"step": 400, "loss": 0.1419, "min": 23.5}
+b_frcnn_scratch_50 {"step": 500, "loss": 0.1255, "min": 28.9}
+b_frcnn_scratch_50 {"step": 600, "loss": 0.1045, "min": 34.4}
+b_frcnn_scratch_50 {"step": 700, "loss": 0.0986, "min": 40.0}
+b_frcnn_scratch_50 {"step": 800, "loss": 0.0859, "min": 45.7, "AP": 0.7708001261702776, "F1": 0.7543993879112472, "P": 0.7608024691358025, "R": 0.7481031866464339, "thr": 0.7785400152206421}
+b_frcnn_scratch_50 done
+b_frcnn_ft_50 {"step": 100, "loss": 0.1124, "min": 5.6}
+b_frcnn_ft_50 {"step": 200, "loss": 0.1349, "min": 11.0}
+b_frcnn_ft_50 {"step": 300, "loss": 0.0953, "min": 16.1}
+b_frcnn_ft_50 {"step": 400, "loss": 0.0887, "min": 21.5}
+b_frcnn_ft_50 {"step": 500, "loss": 0.0697, "min": 26.8}
+b_frcnn_ft_50 {"step": 600, "loss": 0.0721, "min": 32.1}
+b_frcnn_ft_50 {"step": 700, "loss": 0.0803, "min": 37.6}
+b_frcnn_ft_50 {"step": 800, "loss": 0.0833, "min": 43.0, "AP": 0.6976295095188753, "F1": 0.6410684474123539, "P": 0.712430426716141, "R": 0.582701062215478, "thr": 0.8956919312477112}
+b_frcnn_ft_50 done
+b_frcnn_scratch_1000 {"step": 100, "loss": 0.3044, "min": 5.5}
+b_frcnn_scratch_1000 {"step": 200, "loss": 0.1429, "min": 11.2}
+b_frcnn_scratch_1000 {"step": 300, "loss": 0.1337, "min": 16.8}
+b_frcnn_scratch_1000 {"step": 400, "loss": 0.1388, "min": 22.7}
+b_frcnn_scratch_1000 {"step": 500, "loss": 0.1348, "min": 28.6}
+b_frcnn_scratch_1000 {"step": 600, "loss": 0.1218, "min": 34.5}
+b_frcnn_scratch_1000 {"step": 700, "loss": 0.1141, "min": 41.3}
+b_frcnn_scratch_1000 {"step": 800, "loss": 0.1067, "min": 47.6, "AP": 0.8710012167049058, "F1": 0.8283294842186297, "P": 0.840625, "R": 0.8163884673748103, "thr": 0.7907125949859619}
+b_frcnn_scratch_1000 done
+b_frcnn_ft_1000 {"step": 100, "loss": 0.1113, "min": 6.1}
+b_frcnn_ft_1000 {"step": 200, "loss": 0.0833, "min": 12.0}
+b_frcnn_ft_1000 {"step": 300, "loss": 0.0764, "min": 17.7}
+b_frcnn_ft_1000 {"step": 400, "loss": 0.0752, "min": 23.3}
+b_frcnn_ft_1000 {"step": 500, "loss": 0.075, "min": 29.0}
+b_frcnn_ft_1000 {"step": 600, "loss": 0.0698, "min": 35.0}
+b_frcnn_ft_1000 {"step": 700, "loss": 0.071, "min": 42.0}
+b_frcnn_ft_1000 {"step": 800, "loss": 0.0662, "min": 48.6, "AP": 0.9057559870970683, "F1": 0.8355011476664117, "P": 0.8425925925925926, "R": 0.8285280728376327, "thr": 0.8997528553009033}
+b_frcnn_ft_1000 done
+ALLDONE

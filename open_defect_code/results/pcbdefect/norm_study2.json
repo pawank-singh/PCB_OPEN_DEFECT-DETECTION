@@ -1,0 +1,160 @@
+{
+ "pcbdefect/per_image_target5/pre_dr": {
+  "AP": 0.8822,
+  "F1": 0.8366,
+  "P": 0.9034,
+  "R": 0.779,
+  "thr": 0.4483,
+  "R_at_1FPI": 0.9275
+ },
+ "pcbdefect/per_image_target7/pre_dr": {
+  "AP": 0.8915,
+  "F1": 0.8406,
+  "P": 0.9336,
+  "R": 0.7645,
+  "thr": 0.3945,
+  "R_at_1FPI": 0.9203
+ },
+ "pcbdefect/per_image_target7/pre_plain": {
+  "AP": 0.6154,
+  "F1": 0.6283,
+  "P": 0.645,
+  "R": 0.6123,
+  "thr": 0.1891,
+  "R_at_1FPI": 0.6667
+ },
+ "pcbdefect/per_image_target9/pre_dr": {
+  "AP": 0.7519,
+  "F1": 0.7091,
+  "P": 0.6754,
+  "R": 0.7464,
+  "thr": 0.2091,
+  "R_at_1FPI": 0.8116
+ },
+ "pcbdefect/per_image_target11/pre_dr": {
+  "AP": 0.3009,
+  "F1": 0.4625,
+  "P": 0.4201,
+  "R": 0.5145,
+  "thr": 0.1579,
+  "R_at_1FPI": 0.5435
+ },
+ "pcbdefect/fixed_global_target7/pre_dr": {
+  "AP": 0.8735,
+  "F1": 0.8297,
+  "P": 0.9021,
+  "R": 0.7681,
+  "thr": 0.3425,
+  "R_at_1FPI": 0.8949
+ },
+ "pcbdefect/fixed_global_target7/pre_plain": {
+  "AP": 0.3935,
+  "F1": 0.4448,
+  "P": 0.3983,
+  "R": 0.5036,
+  "thr": 0.2103,
+  "R_at_1FPI": 0.5145
+ },
+ "pcbdefect_width_px": [
+  24.0,
+  28.3,
+  32.0,
+  35.06,
+  45.63
+ ],
+ "deeppcb/per_image_target5/pre_dr": {
+  "AP": 0.3494,
+  "F1": 0.4134,
+  "P": 0.4753,
+  "R": 0.3657,
+  "thr": 0.1987,
+  "R_at_1FPI": 0.4203
+ },
+ "deeppcb/per_image_target7/pre_dr": {
+  "AP": 0.4219,
+  "F1": 0.4945,
+  "P": 0.6201,
+  "R": 0.4112,
+  "thr": 0.1815,
+  "R_at_1FPI": 0.4886
+ },
+ "deeppcb/per_image_target7/pre_plain": {
+  "AP": 0.0871,
+  "F1": 0.1661,
+  "P": 0.1959,
+  "R": 0.1442,
+  "thr": 0.0955,
+  "R_at_1FPI": 0.1533
+ },
+ "deeppcb/per_image_target9/pre_dr": {
+  "AP": 0.4013,
+  "F1": 0.4658,
+  "P": 0.5247,
+  "R": 0.4188,
+  "thr": 0.136,
+  "R_at_1FPI": 0.4765
+ },
+ "deeppcb/per_image_target11/pre_dr": {
+  "AP": 0.3645,
+  "F1": 0.4444,
+  "P": 0.4814,
+  "R": 0.4127,
+  "thr": 0.1439,
+  "R_at_1FPI": 0.4446
+ },
+ "deeppcb/fixed_global_target7/pre_dr": {
+  "AP": 0.4179,
+  "F1": 0.467,
+  "P": 0.5375,
+  "R": 0.4127,
+  "thr": 0.2001,
+  "R_at_1FPI": 0.4886
+ },
+ "deeppcb/fixed_global_target7/pre_plain": {
+  "AP": 0.0116,
+  "F1": 0.0479,
+  "P": 0.0315,
+  "R": 0.1002,
+  "thr": 0.0469,
+  "R_at_1FPI": 0.0288
+ },
+ "deeppcb/fixed_half_main/pre_dr": {
+  "AP": 0.4443,
+  "F1": 0.4992,
+  "P": 0.5617,
+  "R": 0.4492,
+  "thr": 0.1733,
+  "R_at_1FPI": 0.5175
+ },
+ "deeppcb/fixed_half_main/pre_plain": {
+  "AP": 0.0203,
+  "F1": 0.0701,
+  "P": 0.0861,
+  "R": 0.0592,
+  "thr": 0.1214,
+  "R_at_1FPI": 0.0607
+ },
+ "deeppcb/fixed_half_binarise_first/pre_dr": {
+  "AP": 0.4902,
+  "F1": 0.5346,
+  "P": 0.5923,
+  "R": 0.4871,
+  "thr": 0.1931,
+  "R_at_1FPI": 0.5372
+ },
+ "deeppcb/fixed_half_binarise_first/pre_plain": {
+  "AP": 0.0206,
+  "F1": 0.0663,
+  "P": 0.0503,
+  "R": 0.0971,
+  "thr": 0.0651,
+  "R_at_1FPI": 0.0531
+ },
+ "deeppcb_width_px": [
+  6.0,
+  8.0,
+  16.0,
+  30.0,
+  84.1
+ ]
+}

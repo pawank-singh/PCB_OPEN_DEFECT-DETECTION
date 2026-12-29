@@ -1,0 +1,60 @@
+{
+ "test": {
+  "n": 24215,
+  "exact_errors": 0,
+  "box_errors": 0,
+  "region_errors": 0
+ },
+ "val": {
+  "n": 24213,
+  "exact_errors": 0,
+  "box_errors": 0,
+  "region_errors": 0
+ },
+ "train": {
+  "n": 193709,
+  "exact_errors": 0,
+  "box_errors": 0,
+  "region_errors": 0
+ },
+ "test_conf": {
+  "min": 0.988940417766571,
+  "p01": 0.9982858896255493,
+  "median": 0.9999948740005493
+ },
+ "test_runner_up_prob": {
+  "max": 0.009820082224905491,
+  "median": 3.542618060237146e-06
+ },
+ "runner_up_adjacent_to_true(<=1px)_frac": 0.8773074746131897,
+ "noise_flipped_pixels": {
+  "0": {
+   "exact": 1.0,
+   "in_box": 1.0
+  },
+  "5": {
+   "exact": 0.9962499737739563,
+   "in_box": 0.9984999895095825
+  },
+  "10": {
+   "exact": 0.9884999990463257,
+   "in_box": 0.9957500100135803
+  },
+  "20": {
+   "exact": 0.9760000109672546,
+   "in_box": 0.9829999804496765
+  },
+  "40": {
+   "exact": 0.9235000014305115,
+   "in_box": 0.9415000081062317
+  },
+  "80": {
+   "exact": 0.7735000252723694,
+   "in_box": 0.7914999723434448
+  }
+ },
+ "erase_6x6_patch_elsewhere": {
+  "exact": 0.9990000128746033,
+  "in_box": 0.9990000128746033
+ }
+}

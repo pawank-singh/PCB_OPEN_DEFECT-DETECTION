@@ -1,0 +1,67 @@
+{
+ "synthetic_plain": {
+  "width_p5_p50_p95": [
+   6.0,
+   6.0,
+   8.0
+  ],
+  "frac_width_gt_12": 0.00034418598311103236,
+  "copper_fraction": 0.1310125,
+  "edge_to_area": 0.3375859266359918,
+  "components_per_1e4px": 2.49609375,
+  "open_box_size_p50": 7.0,
+  "opens_per_1e5px": 4.98046875
+ },
+ "synthetic_dr": {
+  "width_p5_p50_p95": [
+   4.0,
+   6.0,
+   10.0
+  ],
+  "frac_width_gt_12": 0.015264156201400562,
+  "copper_fraction": 0.14851591796875,
+  "edge_to_area": 0.3718920736978306,
+  "components_per_1e4px": 2.8046875,
+  "open_box_size_p50": 7.0,
+  "opens_per_1e5px": 5.3515625
+ },
+ "synthetic_dr_wide": {
+  "width_p5_p50_p95": [
+   4.0,
+   6.0,
+   10.0
+  ],
+  "frac_width_gt_12": 0.029909226296007375,
+  "copper_fraction": 0.15757080078125,
+  "edge_to_area": 0.35704282881847094,
+  "components_per_1e4px": 2.9541015625,
+  "open_box_size_p50": 7.0,
+  "opens_per_1e5px": 6.07421875
+ },
+ "deeppcb_test": {
+  "width_p5_p50_p95": [
+   4.0,
+   6.0,
+   34.0
+  ],
+  "frac_width_gt_12": 0.25839523853095825,
+  "copper_fraction": 0.3226467578125,
+  "edge_to_area": 0.19916103854481004,
+  "components_per_1e4px": 1.787890625,
+  "open_box_size_p50": 21.0,
+  "opens_per_1e5px": 1.287109375
+ },
+ "pcbdefect": {
+  "width_p5_p50_p95": [
+   5.6,
+   8.0,
+   8.8
+  ],
+  "frac_width_gt_12": 0.004162756006885246,
+  "copper_fraction": 0.13940858532265898,
+  "edge_to_area": 0.3412384179068303,
+  "components_per_1e4px": 0.7036597307736951,
+  "open_box_size_p50": 20.0,
+  "opens_per_1e5px": 0.30268087743150623
+ }
+}
